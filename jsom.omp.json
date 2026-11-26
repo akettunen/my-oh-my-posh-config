@@ -1,0 +1,51 @@
+  GNU nano 9.3                                                                                                 jsom.omp.json                                                                                                  Modified  
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "blocks": [
+    {
+      "alignment": "left",
+      "segments": [
+        {
+          "foreground": "#F9F9F9",
+          "options": {
+            "style": "folder"
+          },
+          "style": "diamond",
+          "template": "<#E5E5E5>\ueaf7 </><b>{{ .Path }}</b>",
+          "type": "path"
+        },
+        {
+          "foreground": "#E8E8E8",
+          "options": {
+            "branch_icon": ""
+          },
+          "style": "diamond",
+          "template": "<#ffffff> \u26A1 </><b>{{ .HEAD }}</b>",
+          "type": "git"
+        },
+        {
+          "foreground": "#ffffff",
+          "style": "diamond",
+          "template": "<#ffffff> \u25C9</>",
+          "type": "text"
+        }
+      ],
+      "type": "prompt"
+    },
+    {
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "foreground": "#FFFFFF",
+          "style": "plain",
+          "template": ">",
+          "type": "text"
+        }
+      ],
+      "type": "prompt"
+    }
+  ],
+  "final_space": true,
+  "version": 4
+}
